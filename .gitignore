@@ -5,3 +5,7 @@ venv/
 # Node modules
 node_modules/
 */node_modules/
+# Ignore model files
+*.h5
+*.keras
+*.weights.h5
