@@ -1,0 +1,28 @@
+# Core ML & DL libs
+tensorflow==2.12.0               # For model training and inference
+numpy>=1.21                     # Numeric ops
+
+# Streamlit for frontend UI
+
+streamlit==1.12.0
+
+
+# For API calls (GPT, Llama, etc)
+requests>=2.28.1
+
+# Geolocation & mapping
+geopy==2.3.0                    # Geocoding from location names
+folium==0.14.0                  # For plotting maps (used with Streamlit-folium)
+streamlit-folium==0.11.0        # Folium integration in Streamlit
+
+# Image processing
+Pillow>=9.4.0                   # Image loading & processing
+
+# Optional but recommended for better performance & data manipulation
+pandas>=1.5.0
+
+# For user authentication (simple)
+passlib[bcrypt]==1.7.4          # Secure password hashing
+
+# If you want to handle environment variables for API keys
+python-dotenv==1.0.0

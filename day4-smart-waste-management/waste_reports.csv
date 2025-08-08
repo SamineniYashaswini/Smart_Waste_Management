@@ -1,0 +1,4 @@
+timestamp,username,raw_label,inferred_label,confidence,city,area,latitude,longitude,image_filename
+2025-08-01T16:02:00.268262,admin,Garbage classification,plastic,100.00,hyderabad,ameerpet,17.4375012,78.4482505,microplastics_1110x550_g.jpg
+2025-08-01T16:02:04.053830,admin,Garbage classification,plastic,100.00,hyderabad,ameerpet,17.4375012,78.4482505,microplastics_1110x550_g.jpg
+2025-08-01T16:05:02.286087,admin,Garbage classification,plastic,100.00,hyderabad,ameerpet,17.4375012,78.4482505,microplastics_1110x550_g.jpg
