@@ -1,11 +1,4 @@
-# Python virtual environment
-venv/
-*/venv/
-
-# Node modules
-node_modules/
-*/node_modules/
-# Ignore model files
-*.h5
-*.keras
-*.weights.h5
+# .gitignore
+day4-smart-waste-management/backend/models/user_trained_model.h5
+day4-smart-waste-management/backend/models/user_trained_model.keras
+day4-smart-waste-management/backend/models/user_trained_weights.weights.h5
